@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.css": "/mediconnect/static/css/main.32073a9d.css",
+    "main.js": "/mediconnect/static/js/main.4645e849.js",
+    "index.html": "/mediconnect/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.32073a9d.css",
+    "static/js/main.4645e849.js"
+  ]
+}
